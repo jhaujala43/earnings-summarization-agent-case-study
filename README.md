@@ -12,6 +12,12 @@ A multi-agent system that processes financial inputs and generates structured pe
 - Guidance
 - Questions and answers
 
+
+
+https://github.com/user-attachments/assets/ae13cb88-fa88-42b6-81b8-5c019860a222
+
+
+
 ## Architecture (high level)
 `Earnings reports and calls → Extraction of KPIs, risks, guidance → RAG-grounded summarization → Structured executive brief`
 
